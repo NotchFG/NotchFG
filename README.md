@@ -5,6 +5,7 @@
 <p>
   <a href="mailto:taitubr24@gmail.com"><img src="https://img.shields.io/badge/Email-taitubr24%40gmail.com-8a3a44?style=flat-square&logo=gmail&logoColor=F5F0EB&labelColor=1A1A1A" alt="Email"/></a>
   <a href="https://github.com/NotchFG"><img src="https://img.shields.io/badge/GitHub-NotchFG-8a3a44?style=flat-square&logo=github&logoColor=F5F0EB&labelColor=1A1A1A" alt="GitHub"/></a>
+  <a href="https://notchfg.github.io/"><img src="https://img.shields.io/badge/Portafolio-notchfg.github.io-8a3a44?style=flat-square&logo=googlechrome&logoColor=F5F0EB&labelColor=1A1A1A" alt="Portafolio"/></a>
   <img src="https://img.shields.io/badge/Disponible-Freelance-2E7D5B?style=flat-square&logo=checkmarx&logoColor=F5F0EB&labelColor=1A1A1A" alt="Disponible"/>
   <img src="https://komarev.com/ghpvc/?username=NotchFG&style=flat-square&color=8a3a44&label=Visitas&labelColor=1A1A1A" alt="Visitas"/>
 </p>
